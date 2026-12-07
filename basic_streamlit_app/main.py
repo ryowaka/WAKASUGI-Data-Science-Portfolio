@@ -22,12 +22,23 @@ st.write("Number of variables:", df.shape[1])
 
 # Display Missing Values
 st.subheader("Missing Values")
-st.dataframe(df.isnull().sum())
+st.dataframe(df.isnull().sum().rename("Missing Count"))
 
-# DIsplay the scatterplot of flipper length and body mass, colored by species
-st.subheader("**Flipper Length and Body Mass Relationship by Species**")
+# Display Data Types
+st.subheader("Data Types")
+st.dataframe(df.dtypes)
+
+# Scatterplot
+st.subheader("Relationship Between Penguin Features")
+
+features = ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"]
+
+x_feature = st.selectbox("Choose the X-axis", features, index=2)
+y_feature = st.selectbox("Choose the Y-axis", features, index=3)
+
 fig, ax = plt.subplots()
-sns.scatterplot(data=df, x="flipper_length_mm", y="body_mass_g", hue="species", ax=ax)
+sns.scatterplot(data=df, x=x_feature, y=y_feature,
+                hue="species", ax=ax)
 st.pyplot(fig)
 
 # Display a boxplot comparing the distributions of a selected feature across species
@@ -36,12 +47,24 @@ feature = st.selectbox("**Choose a feature to compare**",
 
 st.subheader(f"**{feature} by Species**")
 fig, ax = plt.subplots()
-sns.boxplot(data=df, x=feature, y="species", ax=ax)
+
+sns.scatterplot(data=df, x=x_feature, y=y_feature, hue="species", ax=ax)
+
+ax.set_title(f"{x_feature} vs. {y_feature}")
+ax.set_xlabel(x_feature)
+ax.set_ylabel(y_feature)
+ax.grid(alpha=0.3)
+
 st.pyplot(fig)
 
 # Display a dataframe of the selected species
-species = st.selectbox("**Choose a species to explore**",
-                       df["species"].dropna().unique())
+species = st.selectbox("Choose a species to explore", df["species"].dropna().unique())
+
 species_data = df[df["species"] == species]
-st.subheader(f"**Data for {species}**")
+
+st.subheader(f"Data for {species}")
+st.write("Number of observations:", species_data.shape[0])
 st.dataframe(species_data)
+
+st.subheader(f"Summary Statistics for {species}")
+st.dataframe(species_data.describe())
