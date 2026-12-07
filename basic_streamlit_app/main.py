@@ -26,7 +26,7 @@ st.dataframe(df.isnull().sum().rename("Missing Count"))
 
 # Display Data Types
 st.subheader("Data Types")
-st.dataframe(df.dtypes)
+st.dataframe(df.dtypes.rename("Data Type"))
 
 # Scatterplot
 st.subheader("Relationship Between Penguin Features")
@@ -37,22 +37,21 @@ x_feature = st.selectbox("Choose the X-axis", features, index=2)
 y_feature = st.selectbox("Choose the Y-axis", features, index=3)
 
 fig, ax = plt.subplots()
-sns.scatterplot(data=df, x=x_feature, y=y_feature,
-                hue="species", ax=ax)
+sns.scatterplot(data=df, x=x_feature, y=y_feature, hue="species", ax=ax)
 st.pyplot(fig)
 
 # Display a boxplot comparing the distributions of a selected feature across species
-feature = st.selectbox("**Choose a feature to compare**", 
-                       ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"])
+feature = st.selectbox("Choose a feature to compare", features)
 
-st.subheader(f"**{feature} by Species**")
+st.subheader(f"{feature} by Species")
+
 fig, ax = plt.subplots()
 
-sns.scatterplot(data=df, x=x_feature, y=y_feature, hue="species", ax=ax)
+sns.boxplot(data=df, x=feature, y="species", ax=ax)
 
-ax.set_title(f"{x_feature} vs. {y_feature}")
-ax.set_xlabel(x_feature)
-ax.set_ylabel(y_feature)
+ax.set_title(f"Distribution of {feature} by Species")
+ax.set_xlabel(feature)
+ax.set_ylabel("Species")
 ax.grid(alpha=0.3)
 
 st.pyplot(fig)
