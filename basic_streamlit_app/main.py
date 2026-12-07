@@ -17,6 +17,13 @@ df = pd.read_csv("data/penguins.csv")
 st.subheader("**Summary Statistics**")
 st.dataframe(df.describe())
 
+st.write("Number of observations:", df.shape[0])
+st.write("Number of variables:", df.shape[1])
+
+# Display Missing Values
+st.subheader("Missing Values")
+st.dataframe(df.isnull().sum())
+
 # DIsplay the scatterplot of flipper length and body mass, colored by species
 st.subheader("**Flipper Length and Body Mass Relationship by Species**")
 fig, ax = plt.subplots()
