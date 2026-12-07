@@ -13,12 +13,14 @@ This app explores:
 # Read the Palmer's Penguins dataset from a CSV file
 df = pd.read_csv("data/penguins.csv")
 
+# Display Dataset Overview
+st.subheader("Dataset Overview")
+st.write("Number of observations:", df.shape[0])
+st.write("Number of variables:", df.shape[1])
+
 # Display Summary Statistics
 st.subheader("**Summary Statistics**")
 st.dataframe(df.describe())
-
-st.write("Number of observations:", df.shape[0])
-st.write("Number of variables:", df.shape[1])
 
 # Display Missing Values
 st.subheader("Missing Values")
@@ -37,7 +39,14 @@ x_feature = st.selectbox("Choose the X-axis", features, index=2)
 y_feature = st.selectbox("Choose the Y-axis", features, index=3)
 
 fig, ax = plt.subplots()
+
 sns.scatterplot(data=df, x=x_feature, y=y_feature, hue="species", ax=ax)
+
+ax.set_title(f"{y_feature} vs. {x_feature}")
+ax.set_xlabel(x_feature)
+ax.set_ylabel(y_feature)
+ax.grid(alpha=0.3)
+
 st.pyplot(fig)
 
 # Display a boxplot comparing the distributions of a selected feature across species
