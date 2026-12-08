@@ -14,17 +14,21 @@ The dataset includes R&D budgets for different departments, federal spending, an
 
 ## What I Did
 
+I checked the data types and missing values before cleaning the data.
+
 I separated the data into department and national data. I used `drop_duplicates()`, `pd.melt()`, `str.split()`, and `str.replace()` to organize the data.
 
-I also made a pivot table to calculate average R&D budgets and created two graphs.
+I also made a pivot table to calculate average R&D budgets and created four graphs.
 
 - A bar chart comparing the top five departments by average R&D budget.
 - A line chart showing how federal spending changed over time.
+- A line chart showing how R&D budgets changed over time for all departments.
+- A line chart comparing the R&D budgets of DOD, NASA, and DOE.
 
 ## How to Run
 
 1. Download the repository and open it in VS Code.
-2. Install pandas and matplotlib using `pip install pandas matplotlib`.
+2. Install pandas, matplotlib, and seaborn using `pip install pandas matplotlib seaborn`.
 3. Open `tidy_data.ipynb` in VS Code with the Jupyter extension.
 4. Run the notebook.
 
