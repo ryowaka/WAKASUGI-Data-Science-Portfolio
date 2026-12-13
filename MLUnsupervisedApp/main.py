@@ -19,7 +19,7 @@ data_selection = st.selectbox(
 
 
 if data_selection == "NBA Player Stats":
-    df = pd.read_csv("MLUnsupervisedApp/data/nba_player_stats.csv",
+    df = pd.read_csv("MLUnsupervisedApp/data/nba_player.csv",
     sep = ";",
     encoding = "latin-1")
 
