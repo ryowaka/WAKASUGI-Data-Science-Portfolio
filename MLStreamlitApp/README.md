@@ -1,34 +1,29 @@
-# Machine Learning Streamlit App
-
+# Unsupervised Machine Learning Streamlit App
 
 ## Overview
 
-I created a Streamlit app where users can train and evaluate machine learning models. They can use the sample dataset or upload their own CSV file, select a target, choose a model, and change its hyperparameters.
-
+I created a Streamlit app where users can explore datasets using K-means clustering, hierarchical clustering, and PCA. They can use the sample dataset or upload their own CSV file, select features, choose a method, and change its hyperparameters.
 
 ## Streamlit App
 
-[Open the Machine Learning Streamlit App](https://wakasugi-ml-app.streamlit.app/)
-
+[Open the Unsupervised Machine Learning Streamlit App](https://wakasugi-data-science-portfolio-mgyqzuipty4rfqm6s3f8jp.streamlit.app/)
 
 ## Dataset
 
-[Mobile Price Classification Dataset (Kaggle)](https://www.kaggle.com/datasets/iabhishekofficial/mobile-price-classification)
+[NBA Player Stats Dataset (Kaggle)](https://www.kaggle.com/datasets/vivovinco/2023-2024-nba-player-stats)
 
-This dataset contains information about mobile phones, such as RAM, battery power, and screen size. I chose `price_range` as the default target because I wanted to predict the price category of a mobile phone based on its specifications.
+This dataset contains NBA player statistics from the 2023-2024 season, such as points, assists, rebounds, and shooting percentages.
 
-Users can also choose a different target.
-
+Users can select which statistics to use for their analysis or upload their own dataset.
 
 ## How to Run Locally
 
 1. Clone this repository.
 2. Open the repository folder in VS Code.
 3. Install the libraries:
-   `pip install -r MLStreamlitApp/requirements.txt`
+   `pip install -r MLUnsupervisedApp/requirements.txt`
 4. Run the app:
-   `streamlit run MLStreamlitApp/main.py`
-
+   `streamlit run MLUnsupervisedApp/main.py`
 
 ## Libraries
 
@@ -37,22 +32,22 @@ Users can also choose a different target.
 - matplotlib (3.11.1)
 - streamlit (1.63.0)
 - scikit-learn (1.9.1)
-
+- scipy (1.18.1)
 
 ## Machine Learning Models
 
-I used two models that we learned in class:
+I used three unsupervised learning methods that we learned in class:
 
-- **KNN:** Users can change the number of neighbors.
-- **Decision Tree:** Users can change the maximum depth and minimum samples split.
+- **K-means Clustering:** Users can change the number of clusters and use the elbow method and silhouette scores to choose the number of clusters.
+- **Hierarchical Clustering:** Users can explore the dendrogram using Ward linkage and change the number of clusters.
+- **PCA:** Users can change the number of principal components and visualize the first two components in a scatterplot.
 
-I used 80% of the data for training and 20% for testing. I also used StandardScaler for KNN.
-
-Users can compare the results using accuracy, precision, recall, F1-score, and a confusion matrix.
-
+I used StandardScaler to standardize the selected features before applying each method.
 
 ## References
 
+- Week 12_1 In-Class Notebook
+- Week 12_2 In-Class Notebook
 - [Streamlit Cheat-Sheet](https://cheat-sheet.streamlit.app/)
 - [Scikit-learn Documentation](https://scikit-learn.org/stable/)
 - [Scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
