@@ -11,7 +11,7 @@ This app explores:
 """)
 
 # Read the Palmer's Penguins dataset from a CSV file
-df = pd.read_csv("data/penguins.csv")
+df = pd.read_csv("basic_streamlit_app/data/penguins.csv")
 
 # Display Dataset Overview
 st.subheader("Dataset Overview")
