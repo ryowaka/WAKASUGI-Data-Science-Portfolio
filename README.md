@@ -1,29 +1,38 @@
+
 # WAKASUGI-Data-Science-Portfolio
 
 - **Email:** [rwakasug@nd.edu](mailto:rwakasug@nd.edu)
 
 ## 🔰About This Repository
 
-This repository is my data science portfolio for Introduction to Data Science. 
-I will use this portfolio to organize my coursework, and projects that I have done in the class. It will also show my progress in Python, data analysis, and data visualization.
+This repository is my data science portfolio for Introduction to Data Science.
+It contains my coursework and projects and shows my progress in Python, data analysis, data visualization, and machine learning.
 
-## 📂Projects
+## 📂At a Glance
 
 ### 🐧 Palmer's Penguins Streamlit App
-🔗[View the Project](https://github.com/ryowaka/WAKASUGI-Data-Science-Portfolio/tree/main/basic_streamlit_app)
+🔗[View the Project](./basic_streamlit_app)
+
+I created a Streamlit app to explore and compare the physical characteristics of penguins.
 
 ### 📊 Federal R&D Budget Tidy Data Project
-🔗[View the Project](https://github.com/ryowaka/WAKASUGI-Data-Science-Portfolio/tree/main/TidyData-Project)
+🔗[View the Project](./TidyData-Project)
 
-I used pandas to clean and visualize federal R&D budget data. This project helped me improve my data analysis skills alongside my first Streamlit project.
+I used pandas to clean and visualize federal R&D budget data.
 
 ### 🤖 Machine Learning Streamlit App
+🔗[View the Project](./MLStreamlitApp)
 
-🔗 [View the Project](https://github.com/ryowaka/WAKASUGI-Data-Science-Portfolio/tree/main/MLStreamlitApp)
+🔗[Streamlit App](https://wakasugi-ml-app.streamlit.app/)
 
-🔗 [Streamlit App](https://wakasugi-ml-app.streamlit.app/)
+I created an interactive app where users can train and evaluate KNN and Decision Tree models.
 
-I created an interactive machine learning app where users can upload their own dataset, train KNN and Decision Tree models, and adjust hyperparameters. This project helped me apply what I learned about machine learning in class and improve my skills in Python and app deployment.
+### 🧠 Unsupervised Machine Learning Streamlit App
+🔗[View the Project](./MLUnsupervisedApp)
+
+🔗[Streamlit App](YOUR_DEPLOYED_APP_URL)
+
+Building on my previous machine learning project, I created an app to explore unlabeled data using K-means, hierarchical clustering, and PCA.
 
 ## ▶️ How to Run
 
@@ -36,3 +45,7 @@ From the root of this repository, run:
 **Machine Learning Streamlit App:**
 
 `streamlit run MLStreamlitApp/main.py`
+
+**Unsupervised Machine Learning Streamlit App:**
+
+`streamlit run MLUnsupervisedApp/main.py`
