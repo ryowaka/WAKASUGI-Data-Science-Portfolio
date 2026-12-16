@@ -11,6 +11,9 @@ Users can:
 - Compare physical characteristics across species using boxplots
 - Explore data for selected species
 
+## Preview
+<img src="Screenshot 2026-12-16 at 3.49.45 AM.png" width="400" alt="Screenshot 1">
+<img src="Screenshot 2026-12-16 at 3.50.19 AM.png" width="400" alt="Screenshot 2">
 
 ## 👨‍🏫 Instructions
 
