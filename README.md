@@ -8,7 +8,7 @@
 This repository is my data science portfolio for Introduction to Data Science.
 It contains my coursework and projects and shows my progress in Python, data analysis, data visualization, and machine learning.
 
-## 📂Projets
+## 📂 At a Glance
 
 ### 🐧 Palmer's Penguins Streamlit App
 🔗[View the Project](./basic_streamlit_app)
@@ -32,7 +32,7 @@ I created an interactive app where users can train and evaluate KNN and Decision
 
 🔗[Streamlit App](https://wakasugi-data-science-portfolio-mgyqzuipty4rfqm6s3f8jp.streamlit.app/)
 
-I created an app to explore unlabeled data using K-means, hierarchical clustering, and PCA.
+Building on my previous machine learning project, I created an app to explore unlabeled data using K-means, hierarchical clustering, and PCA.
 
 ## ▶️ How to Run
 
