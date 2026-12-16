@@ -21,7 +21,8 @@ Users can:
 The selected features are standardized before applying each method.
 
 ## Preview
-![K-means Clustering](<Screenshot 2026-12-16 at 2.19.23 AM.png>)
+<img src="Screenshot 2026-12-16 at 2.19.23 AM.png" width="500" alt="K-means Clustering">
+<img src="Screenshot 2026-12-16 at 2.23.23 AM.png" width="500" alt="Cluster Visualization">
 
 ## Instructions
 
