@@ -11,6 +11,8 @@ I also created a pivot table and two graphs:
 - A bar chart comparing the top five departments by average R&D budget
 - A line chart showing how federal spending changed over time
 
+## Preview
+![alt text](<Screenshot 2026-12-16 at 4.00.30 AM.png>)
 
 ## 👨‍🏫 Instructions
 
