@@ -12,8 +12,8 @@ Users can:
 - Explore data for selected species
 
 ## Preview
-<img src="Screenshot 2026-12-16 at 3.49.45 AM.png" width="400" alt="Screenshot 1">
-<img src="Screenshot 2026-12-16 at 3.50.19 AM.png" width="400" alt="Screenshot 2">
+<img src="Screenshot 2026-12-16 at 3.52.02 AM.png" width="500" alt="Screenshot 1">
+<img src="Screenshot 2026-12-16 at 3.52.23 AM.png" width="500" alt="Screenshot 2">
 
 ## 👨‍🏫 Instructions
 
