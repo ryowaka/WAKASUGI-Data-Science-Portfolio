@@ -30,7 +30,7 @@ I created an interactive app where users can train and evaluate KNN and Decision
 ### 🧠 Unsupervised Machine Learning Streamlit App
 🔗[View the Project](./MLUnsupervisedApp)
 
-🔗[Streamlit App](YOUR_DEPLOYED_APP_URL)
+🔗[Streamlit App](https://wakasugi-data-science-portfolio-mgyqzuipty4rfqm6s3f8jp.streamlit.app/)
 
 Building on my previous machine learning project, I created an app to explore unlabeled data using K-means, hierarchical clustering, and PCA.
 
