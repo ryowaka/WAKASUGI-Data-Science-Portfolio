@@ -1,6 +1,7 @@
+
 # 🐧 Palmer's Penguins Streamlit App
 
-## Overview
+## 👀 Overview
 
 I created a Streamlit app where users can explore and compare the physical characteristics of penguins.
 
@@ -10,13 +11,8 @@ Users can:
 - Compare physical characteristics across species using boxplots
 - Explore data for selected species
 
-## Dataset
 
-[Palmer's Penguins Dataset](https://github.com/allisonhorst/palmerpenguins)
-
-This dataset contains information about three penguin species, including their bill length, bill depth, flipper length, and body mass.
-
-## How to Run Locally
+## 👨‍🏫 Instructions
 
 1. Clone this repository.
 2. Open the repository folder in VS Code.
@@ -24,12 +20,18 @@ This dataset contains information about three penguin species, including their b
 4. Run the app:
    `streamlit run basic_streamlit_app/main.py`
 
-## Libraries
+## 📚 Libraries
 
 - pandas (3.0.5)
 - seaborn (0.13.2)
 - matplotlib (3.11.1)
 - streamlit (1.63.0)
+
+## 🔗 Links
+
+- [Palmer's Penguins Dataset](https://github.com/allisonhorst/palmerpenguins)
+
+This dataset contains information about three penguin species, including their bill length, bill depth, flipper length, and body mass.
 
 ## References
 
