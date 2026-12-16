@@ -1,5 +1,13 @@
 # Unsupervised Machine Learning Streamlit App
 
+
+# 🧠 Unsupervised Machine Learning Streamlit App
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+
 ## Overview
 
 This app allows users to explore NBA player statistics or their own datasets using unsupervised machine learning.
@@ -12,6 +20,9 @@ Users can:
 
 The selected features are standardized before applying each method.
 
+## Preview
+![K-means Clustering](<Screenshot 2026-12-16 at 2.19.23 AM.png>)
+
 ## Instructions
 
 1. Clone this repository.
@@ -21,10 +32,7 @@ The selected features are standardized before applying each method.
 3. Install the required libraries.
 
 4. Run the Streamlit app.
-
-```bash
-streamlit run MLUnsupervisedApp/main.py
-```
+`streamlit run MLUnsupervisedApp/main.py`
 
 5. Choose a dataset, select features, and choose a machine learning method.
 
@@ -53,8 +61,8 @@ Reduces the number of features while retaining as much variance as possible. Use
 
 ## Links
 
+- [Streamlit App](https://wakasugi-data-science-portfolio-mgyqzuipty4rfqm6s3f8jp.streamlit.app/)
 - [NBA Player Stats Dataset](https://www.kaggle.com/datasets/vivovinco/2023-2024-nba-player-stats)
-- Streamlit App (to be added)
 
 ## References
 
