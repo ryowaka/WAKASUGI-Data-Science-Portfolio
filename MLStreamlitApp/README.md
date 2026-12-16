@@ -11,9 +11,6 @@ Users can:
 - Choose between KNN and Decision Tree models
 - Adjust hyperparameters and evaluate model performance
 
-## Preview
-<img src="Screenshot 2026-12-16 at 2.41.45 AM.png" width="500" alt="Screenshot 1">
-<img src="Screenshot 2026-12-16 at 2.42.11 AM.png" width="500" alt="Screenshot 2">
 
 ## 👨‍🏫 Instructions
 
