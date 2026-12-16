@@ -12,7 +12,7 @@ I also created a pivot table and two graphs:
 - A line chart showing how federal spending changed over time
 
 ## Preview
-![alt text](<Screenshot 2026-12-16 at 4.00.30 AM.png>)
+<img src="Screenshot 2026-12-16 at 4.00.30 AM.png" width="500" alt="Federal R&D Budget">
 
 ## 👨‍🏫 Instructions
 
