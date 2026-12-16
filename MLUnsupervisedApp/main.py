@@ -34,13 +34,10 @@ if data_selection == "NBA Player Stats":
     st.subheader("Feature Descriptions")
 
     st.write("""
-    **General Statistics**
     - Age: Player's age
     - G: Games played
     - GS: Games started
     - MP: Minutes per game
-
-    **Shooting Statistics**
     - FG: Field goals made per game
     - FGA: Field goal attempts per game
     - FG%: Field goal percentage
@@ -54,8 +51,6 @@ if data_selection == "NBA Player Stats":
     - FT: Free throws made per game
     - FTA: Free throw attempts per game
     - FT%: Free throw percentage
-
-    **Other Statistics**
     - ORB: Offensive rebounds per game
     - DRB: Defensive rebounds per game
     - TRB: Total rebounds per game
